@@ -1,4 +1,4 @@
-💪 LevelUpFit — Sistema de Gerenciamento de Treinos
+#💪 LevelUpFit — Sistema de Gerenciamento de Treinos
 
 O LevelUpFit é uma aplicação desktop desenvolvida em Java com JavaFX, voltada ao gerenciamento e acompanhamento de treinos de academia. O sistema permite a interação entre alunos e personal trainers, oferecendo funcionalidades para cadastro de usuários, gerenciamento de exercícios, montagem de treinos, execução e acompanhamento do histórico de atividades.
 
