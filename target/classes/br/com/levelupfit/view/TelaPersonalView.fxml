@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane
+        xmlns="http://javafx.com/javafx/21"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="br.com.levelupfit.controller.TelaPersonalController"
+        prefWidth="360"
+        prefHeight="800"
+        style="-fx-background-color: #080D1E;">
+
+    <top>
+        <VBox spacing="12"
+              style="-fx-background-color: #080D1E;">
+
+            <padding>
+                <Insets top="12" right="12" bottom="12" left="12"/>
+            </padding>
+
+            <!-- Cabeçalho -->
+            <HBox alignment="CENTER_LEFT" spacing="10">
+
+                <VBox spacing="3" HBox.hgrow="ALWAYS">
+                    <Label text="PERSONAL"
+                           style="-fx-text-fill: #A66BFF;
+                                  -fx-font-size: 15px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Label fx:id="labelNomePersonal"
+                           text="Personal"
+                           style="-fx-text-fill: #7183AE;
+                                  -fx-font-size: 15px;"/>
+                </VBox>
+
+                <Button text="⇥ SAIR"
+                        onAction="#sair"
+                        style="-fx-background-color: #171329;
+                               -fx-text-fill: #FF5CB8;
+                               -fx-border-color: #54305F;
+                               -fx-border-radius: 8;
+                               -fx-background-radius: 8;"/>
+
+            </HBox>
+
+            <!-- Navegação -->
+            <HBox spacing="5" alignment="CENTER">
+
+                <Button fx:id="botaoAlunos"
+                        text="♧ ALUNOS"
+                        onAction="#mostrarAlunos"
+                        maxWidth="Infinity"
+                        HBox.hgrow="ALWAYS"
+                        style="-fx-background-color: #21183B;
+                               -fx-text-fill: #A66BFF;
+                               -fx-background-radius: 10;"/>
+
+                <Button fx:id="botaoExercicios"
+                        text="⇄ EXERCÍCIOS"
+                        onAction="#mostrarExercicios"
+                        maxWidth="Infinity"
+                        HBox.hgrow="ALWAYS"
+                        style="-fx-background-color: #10172B;
+                               -fx-text-fill: #7183AE;
+                               -fx-background-radius: 10;"/>
+
+                <Button fx:id="botaoGeral"
+                        text="▦ GERAL"
+                        onAction="#mostrarGeral"
+                        maxWidth="Infinity"
+                        HBox.hgrow="ALWAYS"
+                        style="-fx-background-color: #10172B;
+                               -fx-text-fill: #7183AE;
+                               -fx-background-radius: 10;"/>
+
+            </HBox>
+
+        </VBox>
+    </top>
+
+    <!-- Conteúdo que será trocado pelas três abas -->
+    <center>
+        <VBox
+                fx:id="painelConteudo"
+                spacing="12"
+                maxWidth="360"
+                prefWidth="360"
+                maxHeight="720"
+                style="-fx-background-color: #080D1E;">
+
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <Label text="BEM-VINDO AO LEVELUPFIT"
+                   style="-fx-text-fill: white;
+                          -fx-font-size: 16px;
+                          -fx-font-weight: bold;"/>
+
+            <Label text="Selecione uma opção acima."
+                   style="-fx-text-fill: #7183AE;
+                          -fx-font-size: 13px;"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<BorderPane xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="br.com.levelupfit.controller.TelaAlunoController"
+            prefWidth="360" prefHeight="800" style="-fx-background-color: #080D1E;">
+    <top>
+        <VBox spacing="10" style="-fx-background-color: #080D1E;">
+            <padding><Insets top="22" right="15" bottom="14" left="15"/></padding>
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <VBox spacing="2" HBox.hgrow="ALWAYS">
+                    <Label fx:id="labelData" text="Segunda-feira, 26 de Outubro"
+                           style="-fx-text-fill: #7183AE; -fx-font-size: 11px;"/>
+                    <Label fx:id="labelSaudacao" text="OLÁ, ALUNO"
+                           style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+                </VBox>
+                <VBox alignment="CENTER" prefWidth="48" prefHeight="48"
+                      style="-fx-background-color: #20243B; -fx-border-color: #087E91; -fx-border-radius: 30; -fx-background-radius: 30;">
+                    <Label fx:id="labelNivel" text="1"
+                           style="-fx-text-fill: #37E7D4; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                </VBox>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" spacing="8">
+                <Label fx:id="labelExerciciosConcluidos" text="0"
+                       style="-fx-text-fill: #37E7D4; -fx-font-size: 11px; -fx-font-weight: bold;"/>
+                <ProgressBar fx:id="barraProgresso" progress="0" maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                             style="-fx-accent: #37E7D4;"/>
+                <Label fx:id="labelMeta" text="0/50"
+                       style="-fx-text-fill: #7183AE; -fx-font-size: 11px;"/>
+            </HBox>
+            <HBox spacing="6" alignment="CENTER_LEFT">
+                <Label fx:id="labelGenero" text="Gênero" style="-fx-text-fill: #A5B0D0; -fx-font-size: 11px; -fx-background-color: #171D35; -fx-background-radius: 12; -fx-padding: 5 9 5 9;"/>
+                <Label fx:id="labelIdade" text="0 anos" style="-fx-text-fill: #A5B0D0; -fx-font-size: 11px; -fx-background-color: #171D35; -fx-background-radius: 12; -fx-padding: 5 9 5 9;"/>
+                <Label fx:id="labelPeso" text="0 kg" style="-fx-text-fill: #A5B0D0; -fx-font-size: 11px; -fx-background-color: #171D35; -fx-background-radius: 12; -fx-padding: 5 9 5 9;"/>
+                <Label fx:id="labelAltura" text="0 cm" style="-fx-text-fill: #A5B0D0; -fx-font-size: 11px; -fx-background-color: #171D35; -fx-background-radius: 12; -fx-padding: 5 9 5 9;"/>
+            </HBox>
+            <Label fx:id="labelObjetivo" text="Objetivo"
+                   style="-fx-text-fill: #B68AFF; -fx-font-size: 11px; -fx-background-color: #21183B; -fx-border-color: #543078; -fx-border-radius: 12; -fx-background-radius: 12; -fx-padding: 5 10 5 10; -fx-cursor: hand;"/>
+            <HBox fx:id="painelEditor" spacing="6" alignment="CENTER_LEFT" visible="false" managed="false">
+                <TextField fx:id="campoEdicao" promptText="Novo valor" HBox.hgrow="ALWAYS"
+                           style="-fx-background-color: #171D35; -fx-text-fill: white; -fx-prompt-text-fill: #7183AE; -fx-background-radius: 8;"/>
+                <Button fx:id="botaoAtualizar" text="ATUALIZAR" onAction="#atualizarDadoAluno"
+                        style="-fx-background-color: #37E7D4; -fx-text-fill: #080D1E; -fx-font-size: 10px; -fx-font-weight: bold; -fx-background-radius: 8;"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" style="-fx-background: #080D1E; -fx-background-color: #080D1E; -fx-border-color: transparent;">
+            <content>
+                <VBox fx:id="painelConteudo" spacing="12" style="-fx-background-color: #080D1E;">
+                    <padding><Insets top="14" right="15" bottom="16" left="15"/></padding>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER" spacing="0" style="-fx-background-color: #0B1022; -fx-border-color: #252B43 transparent transparent transparent; -fx-border-width: 1 0 0 0;">
+            <Button fx:id="botaoTreinos" text="▦&#10;TREINOS" onAction="#mostrarTreinos" maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                    style="-fx-background-color: transparent; -fx-text-fill: #37E7D4; -fx-font-size: 12px; -fx-font-weight: bold; -fx-padding: 12 0 10 0;"/>
+            <Button fx:id="botaoHistorico" text="◷&#10;HISTÓRICO" onAction="#mostrarHistorico" maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                    style="-fx-background-color: transparent; -fx-text-fill: #7183AE; -fx-font-size: 12px; -fx-padding: 12 0 10 0;"/>
+            <Button fx:id="botaoSair" text="⇥&#10;SAIR" onAction="#sair" maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                    style="-fx-background-color: transparent; -fx-text-fill: #FF7188; -fx-font-size: 12px; -fx-padding: 12 0 10 0;"/>
+        </HBox>
+    </bottom>
+</BorderPane>

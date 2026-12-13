@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="360.0" spacing="15.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.com.levelupfit.controller.CadastroAlunoController">
+   <children>
+      <Pane prefHeight="810.0" prefWidth="360.0">
+         <children>
+            <ImageView fitHeight="800.0" fitWidth="360.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../imagens/TelaCadastroAluno.png" />
+               </image>
+            </ImageView>
+            <TextField fx:id="campoNome" layoutX="20.0" layoutY="252.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="37.0" prefWidth="321.0" promptText="Digite seu nome" style="-fx-text-fill: white; -fx-background-color: #0b1026; -fx-background-radius: 10; -fx-border-radius: 10;" />
+            <TextField fx:id="campoEmail" layoutX="20.0" layoutY="335.0" maxWidth="-Infinity" prefHeight="37.0" prefWidth="321.0" promptText="Digite seu e-mail" style="-fx-text-fill: white; -fx-background-color: #0b1026; -fx-border-radius: 10; -fx-background-radius: 10;" />
+            <PasswordField fx:id="campoSenha" layoutX="17.0" layoutY="418.0" maxWidth="-Infinity" prefHeight="37.0" prefWidth="321.0" promptText="Digite sua senha" style="-fx-text-fill: white; -fx-background-color: #0b1026; -fx-background-radius: 10; -fx-border-radius: 10;" />
+            <RadioButton fx:id="radioMasculino" layoutX="22.0" layoutY="499.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="98.0" />
+            <RadioButton fx:id="radioFeminino" layoutX="137.0" layoutY="499.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="90.0" />
+            <RadioButton fx:id="radioOutro" layoutX="249.0" layoutY="499.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="90.0" />
+            <TextField fx:id="campoPeso" layoutX="21.0" layoutY="579.0" prefHeight="37.0" prefWidth="98.0" style="-fx-text-fill: white; -fx-background-color: #0b1026; -fx-background-radius: 10; -fx-border-radius: 10;" />
+            <ComboBox fx:id="comboObjetivo" layoutX="17.0" layoutY="661.0" prefWidth="150.0" promptText="SelecioneSeu Objetivo" style="-fx-text-fill: white; -fx-background-color: #0b1026;" />
+            <Button fx:id="botaoCriarConta" layoutX="208.0" layoutY="719.0" mnemonicParsing="false" onAction="#criarConta" style="-fx-background-color: #01e5a6; -fx-text-fill: black; -fx-font-size: 15; -fx-font-weight: bold; -fx-background-radius: 12; -fx-padding: 10px 20px;" text="CRIAR CONTA" />
+            <TextField fx:id="campoAltura" layoutX="132.0" layoutY="579.0" prefHeight="37.0" prefWidth="98.0" style="-fx-background-color: #0b1026; -fx-background-radius: 10; -fx-border-radius: 10; -fx-text-fill: white;" />
+            <TextField fx:id="campoIdade" layoutX="243.0" layoutY="579.0" prefHeight="37.0" prefWidth="98.0" style="-fx-background-color: #0b1026; -fx-background-radius: 10; -fx-border-radius: 10; -fx-text-fill: white;" />
+            <Button fx:id="botaoCriarConta1" layoutX="16.0" layoutY="17.0" mnemonicParsing="false" onAction="#voltar" opacity="0.0" prefHeight="31.0" prefWidth="31.0" style="-fx-background-radius: 100;" text="Button" />
+         </children>
+      </Pane>
+   </children>
+</VBox>

@@ -1,0 +1,16 @@
+LEVELUPFIT — PERSISTÊNCIA LOCAL
+
+Os dados são salvos automaticamente em:
+  dados/levelupfit.dat
+
+O caminho é relativo à pasta de execução do projeto. Ao executar o LevelUpFit pelo IntelliJ, mantenha o diretório de trabalho apontando para a pasta raiz LevelUpFit (a mesma pasta que contém pom.xml).
+
+O arquivo é criado automaticamente após o primeiro cadastro ou alteração que precise ser salva. Não é necessário criá-lo manualmente.
+
+PARA COMPARTILHAR COM UM COLEGA
+- Para compartilhar apenas o projeto/código, envie a pasta do projeto sem o arquivo dados/levelupfit.dat. O colega começará com uma base vazia e os dados dele serão salvos localmente nessa pasta.
+- Para compartilhar também as contas e dados atuais, inclua a pasta dados com levelupfit.dat no ZIP. Isso compartilha os dados atuais, inclusive os e-mails e senhas de teste; faça isso somente com contas fictícias/autorizadas.
+- Cada cópia do projeto passa a manter seus próprios dados. Não há sincronização automática entre computadores.
+
+OBSERVAÇÃO
+A persistência usa serialização Java local para este protótipo acadêmico. Ela não criptografa as senhas e não deve ser usada para armazenar dados reais/sensíveis em produção.
